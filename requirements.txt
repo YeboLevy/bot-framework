@@ -1,0 +1,3 @@
+# Bot Framework dependencies
+requests>=2.31.0       # HTTP requests (fetch_api)
+python-dotenv>=1.0.0   # Load .env files (email credentials)

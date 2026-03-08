@@ -1,0 +1,87 @@
+{
+  "city": "Cape Town, South Africa",
+  "temperature": 26.0,
+  "feels_like": 24.6,
+  "feels_label": "Warm \ud83d\ude0a",
+  "humidity": 40,
+  "wind_speed": 13.2,
+  "wind_dir": 163,
+  "wind_label": "SSE",
+  "wind_gusts": 22.0,
+  "conditions": "Clear sky \u2600\ufe0f",
+  "updated_at": "2026-03-08T16:30",
+  "hourly_rows": [
+    {
+      "Time": "16:00",
+      "Temp": "26\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "12 km/h SSE",
+      "Rain chance": "0%"
+    },
+    {
+      "Time": "17:00",
+      "Temp": "26\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "14 km/h SSE",
+      "Rain chance": "0%"
+    },
+    {
+      "Time": "18:00",
+      "Temp": "25\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "14 km/h SSE",
+      "Rain chance": "0%"
+    },
+    {
+      "Time": "19:00",
+      "Temp": "24\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "15 km/h SE",
+      "Rain chance": "0%"
+    },
+    {
+      "Time": "20:00",
+      "Temp": "23\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "16 km/h SE",
+      "Rain chance": "0%"
+    },
+    {
+      "Time": "21:00",
+      "Temp": "23\u00b0C",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "Wind": "15 km/h SE",
+      "Rain chance": "0%"
+    }
+  ],
+  "daily_rows": [
+    {
+      "Day": "Today",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "High / Low": "26\u00b0C / 18\u00b0C",
+      "Rain": "0.0mm",
+      "Wind": "36 km/h SE",
+      "Sunrise": "06:39",
+      "Sunset": "19:13"
+    },
+    {
+      "Day": "Tomorrow",
+      "Conditions": "Clear sky \u2600\ufe0f",
+      "High / Low": "30\u00b0C / 20\u00b0C",
+      "Rain": "0.0mm",
+      "Wind": "14 km/h SE",
+      "Sunrise": "06:40",
+      "Sunset": "19:12"
+    },
+    {
+      "Day": "Tuesday",
+      "Conditions": "Mainly clear \ud83c\udf24",
+      "High / Low": "30\u00b0C / 22\u00b0C",
+      "Rain": "0.0mm",
+      "Wind": "13 km/h SE",
+      "Sunrise": "06:41",
+      "Sunset": "19:11"
+    }
+  ],
+  "surf_note": "\ud83c\udf0a Onshore SE wind (13 km/h) \u2014 expect choppy conditions. Check the forecast."
+}
